@@ -4,6 +4,18 @@ Official Windows installers are available from the [official website](https://bu
 
 正式 Windows 安装包可从[官网](https://burgercompress.visionular.net/download/windows)和 [GitHub Releases](https://github.com/visionular/BurgerCompress/releases)下载。
 
+## 1.0.7 for macOS · 2026-12-07
+
+### English
+
+- Adds a Universal macOS installer for Apple silicon and Intel Macs running macOS 15 or later.
+
+### 简体中文
+
+- 提供 macOS 通用安装包，适用于运行 macOS 15 或更高版本的 Apple 芯片和 Intel Mac。
+
+[Download for macOS / 下载 macOS 版](https://github.com/visionular/BurgerCompress/releases/download/v1.0.7-mac/BurgerCompress-1.0.7-mac-stable-universal.dmg) · [GitHub release / 发行页](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.7-mac)
+
 ## 1.0.9 · 2026-11-26
 
 ### English

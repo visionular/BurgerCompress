@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://burgercompress.visionular.net/?lang=en"><strong>Official Website</strong></a> ·
   <a href="https://burgercompress.visionular.net/download/windows"><strong>Download for Windows</strong></a> ·
+  <a href="https://github.com/visionular/BurgerCompress/releases/download/v1.0.7-mac/BurgerCompress-1.0.7-mac-stable-universal.dmg"><strong>Download for macOS</strong></a> ·
   <a href="CHANGELOG.md">What's new</a> ·
   <a href="SUPPORT.md">Support</a> ·
   <a href="#简体中文">简体中文</a>
@@ -57,6 +58,12 @@ Current stable release: **1.0.9**, published **November 26, 2026** for **Windows
 
 See the bilingual [release notes](CHANGELOG.md).
 
+## Download for macOS
+
+[**Download 1.0.7 for macOS**](https://github.com/visionular/BurgerCompress/releases/download/v1.0.7-mac/BurgerCompress-1.0.7-mac-stable-universal.dmg) · [View the GitHub release](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.7-mac)
+
+The Universal installer requires **macOS 15 or later** and supports **Apple silicon and Intel Macs**. Open the DMG and drag Burger Compress into Applications.
+
 ## Get started
 
 1. **Add files.** Import one or more images or videos.
@@ -85,7 +92,7 @@ Local media processing does not require an account. Sign in to sync personal tem
 
 ## About this repository
 
-This is the official public distribution and support repository for Burger Compress. Repository archives contain product information, release notes, and user documentation. Get the official Windows installer from the website or the **Assets** section of the [GitHub release](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.9).
+This is the official public distribution and support repository for Burger Compress. Repository archives contain product information, release notes, and user documentation. Get the official Windows installer from the website or the [Windows release](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.9) and the macOS installer from the [macOS release](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.7-mac).
 
 Burger Compress is free to use but is **proprietary, closed-source software**. Free use does not grant an open-source license. Unless applicable law or written authorization from Visionular permits otherwise, you may not copy, modify, reverse engineer, repackage, redistribute, sublicense, or resell the application or its components.
 
@@ -99,7 +106,7 @@ Copyright © Visionular. All rights reserved.
 
 **汉堡压缩：免费、简单、好用的图片与视频压缩软件。**
 
-[**官方网站**](https://burgercompress.visionular.net/) · [**下载 Windows 版**](https://burgercompress.visionular.net/download/windows) · [更新日志](CHANGELOG.md) · [支持说明](SUPPORT.md) · [English](#english)
+[**官方网站**](https://burgercompress.visionular.net/) · [**下载 Windows 版**](https://burgercompress.visionular.net/download/windows) · [**下载 macOS 版**](https://github.com/visionular/BurgerCompress/releases/download/v1.0.7-mac/BurgerCompress-1.0.7-mac-stable-universal.dmg) · [更新日志](CHANGELOG.md) · [支持说明](SUPPORT.md) · [English](#english)
 
 ### 图片与视频，轻松压缩，灵活调整
 
@@ -142,6 +149,12 @@ Copyright © Visionular. All rights reserved.
 
 完整双语说明见[更新日志](CHANGELOG.md)。
 
+### 下载 macOS 版
+
+[**下载 macOS 版 1.0.7**](https://github.com/visionular/BurgerCompress/releases/download/v1.0.7-mac/BurgerCompress-1.0.7-mac-stable-universal.dmg) · [查看 GitHub 发行页](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.7-mac)
+
+通用安装包需要 **macOS 15 或更高版本**，适用于搭载 **Apple 芯片或 Intel 处理器的 Mac**。打开 DMG 后，将汉堡压缩拖入「应用程序」文件夹。
+
 ### 三步开始
 
 1. **添加文件：** 导入一张或多张图片、一段或多段视频。
@@ -170,7 +183,7 @@ Copyright © Visionular. All rights reserved.
 
 ### 关于本仓库
 
-这是 Burger Compress（汉堡压缩）的官方公开分发与支持仓库。仓库归档包含产品介绍、更新记录和使用说明。可从官网或 [GitHub 发行页](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.9)的 **Assets** 区域获取正式 Windows 安装包。
+这是 Burger Compress（汉堡压缩）的官方公开分发与支持仓库。仓库归档包含产品介绍、更新记录和使用说明。可从官网或 [Windows 发行页](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.9)下载正式 Windows 安装包，从 [macOS 发行页](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.7-mac)下载 Mac 安装包。
 
 汉堡压缩可以免费使用，但属于 **专有闭源软件**。免费使用不等于授予开源许可。除非适用法律或 Visionular 的书面授权另有允许，不得复制、修改、逆向工程、重新打包、再分发、转授权、转售本软件或其组成部分。
 
