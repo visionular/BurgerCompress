@@ -37,7 +37,7 @@ Media processing runs on your computer. Your source media, thumbnails, file path
 
 [**Download the latest stable installer →**](https://burgercompress.visionular.net/download/windows)
 
-Current stable release: **1.0.9**, published **November 26, 2026** for **Windows 11 x64**.
+The latest stable release for **Windows (x64)** is **1.0.9**, released on **November 26, 2026**.
 
 [**Download 1.0.9 from GitHub**](https://github.com/visionular/BurgerCompress/releases/download/v1.0.9/Burger-Compress-1.0.9-Setup-x64.exe) · [View the GitHub release](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.9)
 
@@ -128,7 +128,7 @@ Copyright © Visionular. All rights reserved.
 
 [**下载最新稳定版安装程序 →**](https://burgercompress.visionular.net/download/windows)
 
-当前稳定版本为 **1.0.9**，于 **2026 年 11 月 26 日**发布，支持 **Windows 11 x64**。
+**Windows 版（x64）** 当前稳定版本为 **1.0.9**，发布于 **2026 年 11 月 26 日**。
 
 [**从 GitHub 下载 1.0.9**](https://github.com/visionular/BurgerCompress/releases/download/v1.0.9/Burger-Compress-1.0.9-Setup-x64.exe) · [查看 GitHub 发行页](https://github.com/visionular/BurgerCompress/releases/tag/v1.0.9)
 
