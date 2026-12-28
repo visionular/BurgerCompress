@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://burgercompress.visionular.net/?lang=en"><strong>Official Website</strong></a> ·
-  <a href="https://burgercompress.visionular.net/download/windows"><strong>Download for Windows</strong></a> ·
+  <a href="https://burgercompress.com/"><strong>Official Website</strong></a> ·
+  <a href="https://burgercompress.com/download/windows"><strong>Download for Windows</strong></a> ·
   <a href="https://github.com/visionular/BurgerCompress/releases/download/v1.0.7-mac/BurgerCompress-1.0.7-mac-stable-universal.dmg"><strong>Download for macOS</strong></a> ·
   <a href="CHANGELOG.md">What's new</a> ·
   <a href="SUPPORT.md">Support</a> ·
@@ -35,7 +35,7 @@ Media processing runs on your computer. Your source media, thumbnails, file path
 
 ## Download for Windows
 
-[**Download the latest stable installer →**](https://burgercompress.visionular.net/download/windows)
+[**Download the latest stable installer →**](https://burgercompress.com/download/windows)
 
 The latest stable release for **Windows (x64)** is **1.0.9**, released on **November 26, 2026**.
 
@@ -88,7 +88,7 @@ Local media processing does not require an account. Sign in to sync personal tem
 - **Account or privacy requests:** email [info@visionular.com](mailto:info@visionular.com).
 - **Security vulnerabilities:** follow [SECURITY.md](SECURITY.md), not a public issue.
 
-[Privacy Notice](https://burgercompress.visionular.net/privacy?lang=en) · [Terms of Service](https://burgercompress.visionular.net/terms?lang=en) · [EULA](https://burgercompress.visionular.net/eula?lang=en)
+[Privacy Notice](https://burgercompress.com/en/privacy/) · [Terms of Service](https://burgercompress.com/en/terms/) · [EULA](https://burgercompress.com/en/eula/)
 
 ## About this repository
 
@@ -106,7 +106,7 @@ Copyright © Visionular. All rights reserved.
 
 **汉堡压缩：免费、简单、好用的图片与视频压缩软件。**
 
-[**官方网站**](https://burgercompress.visionular.net/) · [**下载 Windows 版**](https://burgercompress.visionular.net/download/windows) · [**下载 macOS 版**](https://github.com/visionular/BurgerCompress/releases/download/v1.0.7-mac/BurgerCompress-1.0.7-mac-stable-universal.dmg) · [更新日志](CHANGELOG.md) · [支持说明](SUPPORT.md) · [English](#english)
+[**官方网站**](https://burgercompress.com/) · [**下载 Windows 版**](https://burgercompress.com/download/windows) · [**下载 macOS 版**](https://github.com/visionular/BurgerCompress/releases/download/v1.0.7-mac/BurgerCompress-1.0.7-mac-stable-universal.dmg) · [更新日志](CHANGELOG.md) · [支持说明](SUPPORT.md) · [English](#english)
 
 ### 图片与视频，轻松压缩，灵活调整
 
@@ -126,7 +126,7 @@ Copyright © Visionular. All rights reserved.
 
 ### 下载 Windows 版
 
-[**下载最新稳定版安装程序 →**](https://burgercompress.visionular.net/download/windows)
+[**下载最新稳定版安装程序 →**](https://burgercompress.com/download/windows)
 
 **Windows 版（x64）** 当前稳定版本为 **1.0.9**，发布于 **2026 年 11 月 26 日**。
 
@@ -179,7 +179,7 @@ Copyright © Visionular. All rights reserved.
 - **账户或隐私请求：** 邮件联系 [info@visionular.com](mailto:info@visionular.com)。
 - **安全漏洞：** 按[安全说明](SECURITY.md)私下报告，不提交公开 Issue。
 
-[隐私说明](https://burgercompress.visionular.net/privacy) · [服务条款](https://burgercompress.visionular.net/terms) · [软件许可协议](https://burgercompress.visionular.net/eula)
+[隐私说明](https://burgercompress.com/zh/privacy/) · [服务条款](https://burgercompress.com/zh/terms/) · [软件许可协议](https://burgercompress.com/zh/eula/)
 
 ### 关于本仓库
 

@@ -1,8 +1,8 @@
 # Release notes / 更新日志
 
-Official Windows installers are available from the [official website](https://burgercompress.visionular.net/download/windows) and [GitHub Releases](https://github.com/visionular/BurgerCompress/releases).
+Official Windows installers are available from the [official website](https://burgercompress.com/download/windows) and [GitHub Releases](https://github.com/visionular/BurgerCompress/releases).
 
-正式 Windows 安装包可从[官网](https://burgercompress.visionular.net/download/windows)和 [GitHub Releases](https://github.com/visionular/BurgerCompress/releases)下载。
+正式 Windows 安装包可从[官网](https://burgercompress.com/download/windows)和 [GitHub Releases](https://github.com/visionular/BurgerCompress/releases)下载。
 
 ## 1.0.7 for macOS · 2026-12-07
 

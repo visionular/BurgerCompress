@@ -33,7 +33,7 @@ Email [info@visionular.com](mailto:info@visionular.com) for:
 
 Security vulnerabilities must be reported privately according to [SECURITY.md](SECURITY.md), not through a public issue.
 
-Official website: [burgercompress.visionular.net](https://burgercompress.visionular.net/)
+Official website: [burgercompress.com](https://burgercompress.com/)
 
 ---
 
@@ -72,4 +72,4 @@ Official website: [burgercompress.visionular.net](https://burgercompress.visionu
 
 安全漏洞请按照 [SECURITY.md](SECURITY.md) 私下报告，不要提交公开 Issue。
 
-官方网站：[burgercompress.visionular.net](https://burgercompress.visionular.net/)
+官方网站：[burgercompress.com](https://burgercompress.com/)
